@@ -522,6 +522,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/Iamutkarshkumar/LEETCODE/tree/master/0258-add-digits) |
 | [0264-ugly-number-ii](https://github.com/Iamutkarshkumar/LEETCODE/tree/master/0264-ugly-number-ii) |
 | [0279-perfect-squares](https://github.com/Iamutkarshkumar/LEETCODE/tree/master/0279-perfect-squares) |
+| [0319-bulb-switcher](https://github.com/Iamutkarshkumar/LEETCODE/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/Iamutkarshkumar/LEETCODE/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Iamutkarshkumar/LEETCODE/tree/master/0342-power-of-four) |
 | [0367-valid-perfect-square](https://github.com/Iamutkarshkumar/LEETCODE/tree/master/0367-valid-perfect-square) |
@@ -1980,6 +1981,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/Iamutkarshkumar/LEETCODE/tree/master/0319-bulb-switcher) |
 | [3828-final-element-after-subarray-deletions](https://github.com/Iamutkarshkumar/LEETCODE/tree/master/3828-final-element-after-subarray-deletions) |
 ## Game Theory
 |  |
