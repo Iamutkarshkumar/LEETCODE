@@ -1,14 +1,13 @@
 class Solution {
 public:
     vector<int> toggleLightBulbs(vector<int>& bulbs) {
-        map<int,bool> mp;
+        vector<bool> help(101,false);
         for(auto ele: bulbs){
-            if(mp.count(ele)) mp[ele]=!mp[ele];
-            else mp[ele]=true;
+            help[ele]==0 ? help[ele]=1 : help[ele]=0;
         }
         vector<int> ans;
-        for(auto ele: mp){
-            if(ele.second) ans.push_back(ele.first);
+        for(int i=1;i<=100;i++){
+            if(help[i]) ans.push_back(i);
         }
         return ans;
     }
